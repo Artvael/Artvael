@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="Three Guardians — Annie Leonhart, The Fire Keeper, and The Doll">
+  <defs>
+    <linearGradient id="cardBg1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0b1526"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+    <linearGradient id="cardBg2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e130b"/>
+      <stop offset="100%" stop-color="#0d0a0c"/>
+    </linearGradient>
+    <linearGradient id="cardBg3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a1026"/>
+      <stop offset="100%" stop-color="#0c0914"/>
+    </linearGradient>
+
+    <radialGradient id="g1" cx="50%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#0b1526" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="50%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#1e130b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g3" cx="50%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#1a1026" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <style>
+      .lev { animation: lev 4.5s ease-in-out infinite; }
+      .lev2 { animation: lev 5.2s ease-in-out infinite 1s; }
+      .spark { animation: sparkUp 3.6s linear infinite; }
+      .spark2 { animation: sparkUp 4.4s linear infinite 1.4s; }
+      .petal { animation: petalFall 6s ease-in-out infinite; }
+      .petal2 { animation: petalFall 7.2s ease-in-out infinite 2.2s; }
+      .pulse { animation: pulseOp 3.8s ease-in-out infinite; }
+      @keyframes lev {
+        0%, 100% { transform: translateY(0px); }
+        50%      { transform: translateY(-7px); }
+      }
+      @keyframes sparkUp {
+        0%   { transform: translateY(0px); opacity: 0; }
+        20%  { opacity: 0.95; }
+        100% { transform: translateY(-65px); opacity: 0; }
+      }
+      @keyframes petalFall {
+        0%   { transform: translate(0px, -12px) rotate(0deg); opacity: 0; }
+        20%  { opacity: 0.85; }
+        100% { transform: translate(-22px, 58px) rotate(40deg); opacity: 0; }
+      }
+      @keyframes pulseOp {
+        0%, 100% { opacity: 0.45; }
+        50%      { opacity: 0.9; }
+      }
+    </style>
+  </defs>
+
+  <!-- PANEL 1: ANNIE LEONHART -->
+  <g transform="translate(15, 14)">
+    <rect x="0" y="0" width="376" height="352" rx="16" fill="url(#cardBg1)" stroke="#38bdf8" stroke-width="1.3" stroke-opacity="0.6"/>
+    <rect x="0" y="0" width="376" height="352" rx="16" fill="url(#g1)"/>
+    <rect x="8" y="8" width="360" height="336" rx="11" fill="none" stroke="#7dd3fc" stroke-width="0.6" stroke-opacity="0.25"/>
+
+    <text x="188" y="34" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="10" font-weight="700" letter-spacing="3" fill="#7dd3fc">I · ATTACK ON TITAN</text>
+
+    <g transform="translate(188, 126)">
+      <polygon class="pulse" points="0,-72 62,-36 62,36 0,72 -62,36 -62,-36" fill="#0c4a6e" fill-opacity="0.28" stroke="#38bdf8" stroke-width="1.4"/>
+      <polygon class="lev" points="-78,-36 -64,-54 -56,-30 -68,-14" fill="#7dd3fc" fill-opacity="0.7" filter="url(#glow)"/>
+      <polygon class="lev2" points="64,-48 78,-62 84,-38 70,-24" fill="#38bdf8" fill-opacity="0.65" filter="url(#glow)"/>
+      <circle cx="0" cy="-42" r="12" fill="#0f172a" stroke="#bae6fd" stroke-width="1.2"/>
+      <path d="M -22,-20 C -22,-38 -12,-46 0,-46 C 12,-46 22,-38 22,-20 C 22,-4 16,10 10,16 L -10,16 C -16,10 -22,-4 -22,-20 Z" fill="#0f172a" stroke="#7dd3fc" stroke-width="1.3"/>
+      <path d="M -20,-24 Q -6,-10 0,-30 Q 8,-12 20,-24 L 18,-6 Q 8,-14 0,-12 Q -8,-14 -18,-6 Z" fill="#1e293b"/>
+      <line x1="-10" y1="-8" x2="-3" y2="-7" stroke="#e0f2fe" stroke-width="1.8" stroke-linecap="round"/>
+      <line x1="3" y1="-7" x2="10" y2="-8" stroke="#e0f2fe" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M -9,16 L -34,34 L -28,54 L 28,54 L 34,34 L 9,16 Z" fill="#0f172a" stroke="#38bdf8" stroke-width="1.3"/>
+      <polygon points="0,34 6,41 0,48 -6,41" fill="#38bdf8" stroke="#e0f2fe" stroke-width="0.9"/>
+    </g>
+
+    <text x="188" y="232" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="700" letter-spacing="2" fill="#f8fafc">ANNIE LEONHART</text>
+    <text x="188" y="256" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" font-style="italic" fill="#bae6fd">"Discipline, precision, and unbreakable form."</text>
+
+    <line x1="56" y1="274" x2="320" y2="274" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="188" y="298" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.4" fill="#38bdf8">BACKEND &amp; SYSTEMS</text>
+    <text x="188" y="320" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" fill="#cbd5e1">PHP · Laravel 12 · MySQL · RHEL</text>
+  </g>
+
+  <!-- PANEL 2: THE FIRE KEEPER -->
+  <g transform="translate(412, 14)">
+    <rect x="0" y="0" width="376" height="352" rx="16" fill="url(#cardBg2)" stroke="#f59e0b" stroke-width="1.4" stroke-opacity="0.72"/>
+    <rect x="0" y="0" width="376" height="352" rx="16" fill="url(#g2)"/>
+    <rect x="8" y="8" width="360" height="336" rx="11" fill="none" stroke="#fbbf24" stroke-width="0.6" stroke-opacity="0.28"/>
+
+    <text x="188" y="34" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="10" font-weight="700" letter-spacing="3" fill="#fbbf24">II · DARK SOULS III</text>
+
+    <g transform="translate(188, 126)">
+      <circle class="pulse" cx="0" cy="0" r="68" fill="#7c2d12" fill-opacity="0.22" stroke="#f59e0b" stroke-width="1.4"/>
+      <circle cx="0" cy="0" r="56" fill="none" stroke="#fbbf24" stroke-width="0.8" stroke-dasharray="4 4" stroke-opacity="0.65"/>
+      <circle class="spark" cx="-38" cy="36" r="2.2" fill="#fde047"/>
+      <circle class="spark2" cx="40" cy="32" r="2" fill="#fb923c"/>
+      <circle class="spark" cx="12" cy="48" r="1.8" fill="#fbbf24"/>
+      <path d="M -26,-16 C -26,-42 -14,-52 0,-52 C 14,-52 26,-42 26,-16 C 28,12 24,30 18,44 L -18,44 C -24,30 -28,12 -26,-16 Z" fill="#1c1917" stroke="#fbbf24" stroke-width="1.2"/>
+      <path d="M -22,-22 L -10,-28 L 0,-20 L 10,-28 L 22,-22 L 20,-10 L 0,-13 L -20,-10 Z" fill="#e2e8f0" stroke="#fbbf24" stroke-width="1"/>
+      <path d="M -14,16 L -40,42 L -32,56 L 32,56 L 40,42 L 14,16 Z" fill="#141115" stroke="#f59e0b" stroke-width="1.3"/>
+      <path class="lev" d="M 0,14 C 9,25 11,36 6,44 C 2,48 -2,48 -6,44 C -11,36 -9,25 0,14 Z" fill="#f59e0b" filter="url(#glow)"/>
+      <path class="lev" d="M 0,24 C 5,31 5,38 2,43 C 0,45 -2,43 -2,43 C -5,38 -5,31 0,24 Z" fill="#fef08a"/>
+    </g>
+
+    <text x="188" y="232" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="700" letter-spacing="2" fill="#f8fafc">THE FIRE KEEPER</text>
+    <text x="188" y="256" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" font-style="italic" fill="#fde68a">"Ashen One, touch the darkness within me."</text>
+
+    <line x1="56" y1="274" x2="320" y2="274" stroke="#f59e0b" stroke-opacity="0.38" stroke-width="1"/>
+    <text x="188" y="298" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.4" fill="#fbbf24">AI &amp; PROMPT SYSTEMS</text>
+    <text x="188" y="320" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" fill="#cbd5e1">Python · AI Systems · Filament CMS</text>
+  </g>
+
+  <!-- PANEL 3: THE DOLL -->
+  <g transform="translate(809, 14)">
+    <rect x="0" y="0" width="376" height="352" rx="16" fill="url(#cardBg3)" stroke="#c084fc" stroke-width="1.3" stroke-opacity="0.62"/>
+    <rect x="0" y="0" width="376" height="352" rx="16" fill="url(#g3)"/>
+    <rect x="8" y="8" width="360" height="336" rx="11" fill="none" stroke="#e9d5ff" stroke-width="0.6" stroke-opacity="0.25"/>
+
+    <text x="188" y="34" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="10" font-weight="700" letter-spacing="3" fill="#e9d5ff">III · BLOODBORNE</text>
+
+    <g transform="translate(188, 126)">
+      <circle class="pulse" cx="0" cy="0" r="68" fill="#581c87" fill-opacity="0.22" stroke="#c084fc" stroke-width="1.4"/>
+      <circle cx="24" cy="-28" r="18" fill="#f8fafc" opacity="0.82" filter="url(#glow)"/>
+      <circle cx="32" cy="-32" r="15" fill="#181024"/>
+      <ellipse class="petal" cx="-46" cy="-36" rx="4" ry="2" fill="#f8fafc"/>
+      <ellipse class="petal2" cx="50" cy="-20" rx="3.8" ry="1.8" fill="#e9d5ff"/>
+      <path d="M -24,-20 C -26,-44 -14,-54 0,-54 C 14,-54 26,-44 24,-20 C 24,-4 18,10 10,16 L -10,16 C -18,10 -24,-4 -24,-20 Z" fill="#120f1c" stroke="#e9d5ff" stroke-width="1.3"/>
+      <path d="M -21,-24 Q 0,-44 21,-24" fill="none" stroke="#f8fafc" stroke-width="1.1" stroke-dasharray="3 2"/>
+      <path d="M -10,-8 Q -6,-5 -2,-8" fill="none" stroke="#e9d5ff" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M 2,-8 Q 6,-5 10,-8" fill="none" stroke="#e9d5ff" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M -10,16 L -38,38 L -32,56 L 32,56 L 38,38 L 10,16 Z" fill="#120f1c" stroke="#c084fc" stroke-width="1.3"/>
+      <circle cx="0" cy="32" r="4.5" fill="#f43f5e" stroke="#f8fafc" stroke-width="1"/>
+    </g>
+
+    <text x="188" y="232" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="700" letter-spacing="2" fill="#f8fafc">THE DOLL</text>
+    <text x="188" y="256" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" font-style="italic" fill="#e9d5ff">"May you find your worth in the waking world."</text>
+
+    <line x1="56" y1="274" x2="320" y2="274" stroke="#c084fc" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="188" y="298" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.4" fill="#c084fc">FRONTEND &amp; CRAFT</text>
+    <text x="188" y="320" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" fill="#cbd5e1">TypeScript · Tailwind · Blade · Flutter</text>
+  </g>
+</svg>

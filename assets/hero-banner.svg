@@ -1,0 +1,264 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Artvael Victor — Annie Leonhart, The Fire Keeper, and The Doll Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06080f"/>
+      <stop offset="35%" stop-color="#0d111d"/>
+      <stop offset="65%" stop-color="#150f19"/>
+      <stop offset="100%" stop-color="#09070e"/>
+    </linearGradient>
+
+    <radialGradient id="annieGlow" cx="16%" cy="52%" r="28%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#0284c7" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#06080f" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="emberGlow" cx="50%" cy="62%" r="32%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.36"/>
+      <stop offset="45%" stop-color="#ea580c" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#09070e" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="dollGlow" cx="84%" cy="50%" r="28%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#be123c" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#09070e" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="32%" stop-color="#f8fafc"/>
+      <stop offset="52%" stop-color="#fbbf24"/>
+      <stop offset="72%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e9d5ff"/>
+    </linearGradient>
+
+    <linearGradient id="crystalGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#0369a1" stop-opacity="0.5"/>
+    </linearGradient>
+
+    <linearGradient id="flameOuter" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#dc2626"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fef08a"/>
+    </linearGradient>
+
+    <linearGradient id="flameInner" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="60%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+
+    <linearGradient id="moonGrad" x1="20%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="60%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.7"/>
+    </linearGradient>
+
+    <linearGradient id="goldBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#f59e0b" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.65"/>
+    </linearGradient>
+
+    <linearGradient id="shimmerGrad" x1="395" y1="132" x2="805" y2="132" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#38bdf8" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#fbbf24" stop-opacity="0.95"/>
+      <stop offset="80%" stop-color="#c084fc" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <style>
+      .float-slow { animation: floatSlow 5.5s ease-in-out infinite; }
+      .float-med  { animation: floatMed 4.2s ease-in-out infinite; }
+      .float-rev  { animation: floatRev 6s ease-in-out infinite; }
+      .flicker    { animation: flicker 2.2s ease-in-out infinite; transform-origin: 600px 282px; }
+      .flicker-in { animation: flickerIn 1.6s ease-in-out infinite; transform-origin: 600px 282px; }
+      .ember-1    { animation: riseEmber 4.5s linear infinite; }
+      .ember-2    { animation: riseEmber 5.8s linear infinite 1.2s; }
+      .ember-3    { animation: riseEmber 3.9s linear infinite 2.4s; }
+      .ember-4    { animation: riseEmber 5.1s linear infinite 0.6s; }
+      .petal-1    { animation: driftPetal 7s ease-in-out infinite; }
+      .petal-2    { animation: driftPetal 8.5s ease-in-out infinite 1.8s; }
+      .petal-3    { animation: driftPetal 6.5s ease-in-out infinite 3.1s; }
+      .pulse-ring { animation: pulseRing 4.5s ease-in-out infinite; }
+      .shimmer    { animation: shimmerBar 5s ease-in-out infinite; }
+
+      @keyframes floatSlow {
+        0%, 100% { transform: translateY(0px); }
+        50%      { transform: translateY(-9px); }
+      }
+      @keyframes floatMed {
+        0%, 100% { transform: translateY(0px); }
+        50%      { transform: translateY(-6px); }
+      }
+      @keyframes floatRev {
+        0%, 100% { transform: translateY(0px); }
+        50%      { transform: translateY(7px); }
+      }
+      @keyframes flicker {
+        0%, 100% { transform: scaleY(1) scaleX(1); opacity: 0.95; }
+        25%      { transform: scaleY(1.07) scaleX(0.96); opacity: 1; }
+        55%      { transform: scaleY(0.95) scaleX(1.03); opacity: 0.88; }
+        80%      { transform: scaleY(1.05) scaleX(0.98); opacity: 0.98; }
+      }
+      @keyframes flickerIn {
+        0%, 100% { transform: scaleY(1); opacity: 0.92; }
+        50%      { transform: scaleY(1.10); opacity: 1; }
+      }
+      @keyframes riseEmber {
+        0%   { transform: translate(0px, 0px) scale(1); opacity: 0; }
+        15%  { opacity: 0.95; }
+        70%  { opacity: 0.7; }
+        100% { transform: translate(14px, -110px) scale(0.3); opacity: 0; }
+      }
+      @keyframes driftPetal {
+        0%   { transform: translate(0px, -20px) rotate(0deg); opacity: 0; }
+        20%  { opacity: 0.85; }
+        80%  { opacity: 0.65; }
+        100% { transform: translate(-38px, 75px) rotate(45deg); opacity: 0; }
+      }
+      @keyframes pulseRing {
+        0%, 100% { opacity: 0.35; }
+        50%      { opacity: 0.75; }
+      }
+      @keyframes shimmerBar {
+        0%, 100% { opacity: 0.55; }
+        50%      { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <!-- Base Dark Canvas -->
+  <rect x="0" y="0" width="1200" height="360" rx="18" fill="url(#bgGrad)"/>
+  <rect x="0" y="0" width="1200" height="360" rx="18" fill="url(#annieGlow)"/>
+  <rect x="0" y="0" width="1200" height="360" rx="18" fill="url(#emberGlow)"/>
+  <rect x="0" y="0" width="1200" height="360" rx="18" fill="url(#dollGlow)"/>
+
+  <!-- Subtle Gothic Cathedral Arches in Background -->
+  <g stroke="#ffffff" stroke-opacity="0.06" fill="none" stroke-width="1.2">
+    <path d="M 80 350 L 80 140 Q 190 20 300 140 L 300 350"/>
+    <path d="M 430 350 L 430 115 Q 600 -10 770 115 L 770 350"/>
+    <path d="M 900 350 L 900 140 Q 1010 20 1120 140 L 1120 350"/>
+    <circle cx="600" cy="112" r="46"/>
+    <circle cx="600" cy="112" r="32"/>
+  </g>
+
+  <!-- Outer Ornate Frame -->
+  <rect x="10" y="10" width="1180" height="340" rx="14" fill="none" stroke="url(#goldBorder)" stroke-width="1.5" stroke-opacity="0.75"/>
+  <rect x="18" y="18" width="1164" height="324" rx="10" fill="none" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.12"/>
+
+  <!-- Starfield -->
+  <g fill="#f8fafc" opacity="0.5">
+    <circle cx="95" cy="52" r="1.2"/><circle cx="245" cy="38" r="1.5"/><circle cx="368" cy="64" r="1.1"/>
+    <circle cx="485" cy="42" r="1.3"/><circle cx="715" cy="45" r="1.2"/><circle cx="835" cy="60" r="1.5"/>
+    <circle cx="955" cy="38" r="1.2"/><circle cx="1110" cy="54" r="1.4"/><circle cx="330" cy="295" r="1.1"/>
+    <circle cx="870" cy="300" r="1.2"/>
+  </g>
+
+  <!-- ==================== LEFT: ANNIE LEONHART (CRYSTAL REALM) ==================== -->
+  <g id="annie-realm">
+    <polygon class="pulse-ring" points="190,46 276,138 250,264 130,264 104,138" fill="none" stroke="#38bdf8" stroke-width="1.4" stroke-dasharray="6 4"/>
+    <polygon points="190,62 262,142 240,252 140,252 118,142" fill="#0c4a6e" fill-opacity="0.22" stroke="#7dd3fc" stroke-width="1" stroke-opacity="0.5"/>
+
+    <g class="float-slow" filter="url(#softGlow)">
+      <polygon points="105,92 121,66 132,96 116,120" fill="url(#crystalGrad)" stroke="#e0f2fe" stroke-width="0.8"/>
+      <polygon points="262,78 278,56 286,88 268,108" fill="url(#crystalGrad)" stroke="#e0f2fe" stroke-width="0.8"/>
+    </g>
+    <g class="float-rev">
+      <polygon points="88,210 102,188 112,216 96,236" fill="#38bdf8" fill-opacity="0.55" stroke="#bae6fd" stroke-width="0.7"/>
+      <polygon points="274,218 288,194 298,224 282,244" fill="#38bdf8" fill-opacity="0.55" stroke="#bae6fd" stroke-width="0.7"/>
+    </g>
+
+    <g transform="translate(190, 166)">
+      <circle cx="0" cy="-64" r="17" fill="#0f172a" stroke="#7dd3fc" stroke-width="1.3"/>
+      <path d="M -30,-32 C -32,-56 -16,-66 0,-66 C 16,-66 32,-56 30,-32 C 32,-12 24,8 16,18 L -16,18 C -24,8 -32,-12 -30,-32 Z" fill="#0f172a" stroke="#7dd3fc" stroke-width="1.4"/>
+      <path d="M -26,-36 Q -10,-20 -2,-46 Q 10,-24 26,-38 L 24,-10 Q 12,-22 0,-18 Q -12,-22 -24,-10 Z" fill="#1e293b" stroke="#38bdf8" stroke-width="0.8" stroke-opacity="0.7"/>
+      <path d="M -14,-14 L -5,-12" stroke="#bae6fd" stroke-width="2" stroke-linecap="round"/>
+      <path d="M 5,-12 L 14,-14" stroke="#bae6fd" stroke-width="2" stroke-linecap="round"/>
+      <path d="M -10,16 L -12,34 L -48,56 L -42,80 L 42,80 L 48,56 L 12,34 L 10,16 Z" fill="#0f172a" stroke="#38bdf8" stroke-width="1.4"/>
+      <path d="M -16,32 L 0,54 L 16,32" fill="none" stroke="#7dd3fc" stroke-width="1.3"/>
+      <polygon points="0,56 7,64 0,72 -7,64" fill="#38bdf8" stroke="#e0f2fe" stroke-width="0.9"/>
+    </g>
+
+    <text x="190" y="294" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" font-weight="700" letter-spacing="3.5" fill="#7dd3fc">ANNIE LEONHART</text>
+    <text x="190" y="313" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="9.5" letter-spacing="2" fill="#94a3b8">CRYSTAL HARDENING · AOT</text>
+  </g>
+
+  <!-- ==================== CENTER: ARTVAEL VICTOR & THE FIRE KEEPER ==================== -->
+  <g id="center-realm">
+    <text x="600" y="54" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="10.5" font-weight="700" letter-spacing="5" fill="#fbbf24" opacity="0.9">ASHEN COVENANT · HUNTER'S DREAM</text>
+    <text x="600" y="114" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="700" letter-spacing="6" fill="url(#titleGrad)" filter="url(#softGlow)">ARTVAEL VICTOR</text>
+
+    <!-- Animated Shimmer Rule -->
+    <rect class="shimmer" x="395" y="131" width="410" height="1.8" rx="1" fill="url(#shimmerGrad)"/>
+    <polygon points="600,126 606,132 600,138 594,132" fill="#fbbf24"/>
+
+    <text x="600" y="158" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="13" font-weight="600" letter-spacing="3.2" fill="#e2e8f0">SOFTWARE ENGINEER  ·  AI ENTHUSIAST  ·  FULL-STACK BUILDER</text>
+    <text x="600" y="180" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="11" letter-spacing="1.8" fill="#94a3b8">SMKN 64 Jakarta · Laravel 12 · Filament CMS · Prompt Engineering</text>
+
+    <!-- Coiled Sword Bonfire -->
+    <g id="bonfire">
+      <ellipse cx="600" cy="288" rx="76" ry="13" fill="#1c1917" stroke="#f59e0b" stroke-width="0.9" stroke-opacity="0.45"/>
+      <ellipse cx="600" cy="288" rx="44" ry="7" fill="#f59e0b" fill-opacity="0.22"/>
+
+      <path class="flicker" d="M 600,204 C 618,230 632,250 622,276 C 616,286 584,286 578,276 C 568,250 582,230 600,204 Z" fill="url(#flameOuter)" filter="url(#softGlow)"/>
+      <path class="flicker-in" d="M 600,226 C 611,246 616,262 610,278 C 605,284 595,284 590,278 C 584,262 589,246 600,226 Z" fill="url(#flameInner)"/>
+
+      <path d="M 600,196 L 600,290" stroke="#e2e8f0" stroke-width="3" stroke-linecap="round"/>
+      <path d="M 594,216 Q 607,226 594,238 Q 607,250 594,262" fill="none" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+      <path d="M 583,210 L 617,210" stroke="#fbbf24" stroke-width="2.6" stroke-linecap="round"/>
+      <circle cx="600" cy="195" r="3.5" fill="#fbbf24"/>
+
+      <circle class="ember-1" cx="585" cy="272" r="2.2" fill="#fde047"/>
+      <circle class="ember-2" cx="614" cy="268" r="1.9" fill="#fb923c"/>
+      <circle class="ember-3" cx="598" cy="256" r="2.5" fill="#fbbf24"/>
+      <circle class="ember-4" cx="622" cy="278" r="1.6" fill="#fef08a"/>
+      <circle class="ember-2" cx="576" cy="276" r="1.8" fill="#f59e0b"/>
+      <circle class="ember-1" cx="606" cy="262" r="1.7" fill="#fde047"/>
+    </g>
+
+    <text x="600" y="317" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" font-weight="700" letter-spacing="3.5" fill="#fbbf24">THE FIRE KEEPER</text>
+    <text x="600" y="334" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="9.5" letter-spacing="2" fill="#94a3b8">FIRST FLAME · DARK SOULS III</text>
+  </g>
+
+  <!-- ==================== RIGHT: THE DOLL (HUNTER'S DREAM) ==================== -->
+  <g id="doll-realm">
+    <circle class="pulse-ring" cx="1010" cy="154" r="88" fill="none" stroke="#c084fc" stroke-width="1.3" stroke-dasharray="5 5"/>
+    <circle cx="1010" cy="112" r="46" fill="url(#moonGrad)" opacity="0.22"/>
+    <circle cx="1010" cy="112" r="34" fill="url(#moonGrad)" opacity="0.88" filter="url(#softGlow)"/>
+    <circle cx="1024" cy="104" r="28" fill="#110d18"/>
+
+    <g fill="#f1f5f9" opacity="0.85">
+      <ellipse class="petal-1" cx="950" cy="96" rx="4.5" ry="2.2" transform="rotate(-25 950 96)"/>
+      <ellipse class="petal-2" cx="1078" cy="108" rx="4" ry="2" transform="rotate(20 1078 108)"/>
+      <ellipse class="petal-3" cx="1045" cy="72" rx="3.8" ry="1.8" transform="rotate(-15 1045 72)"/>
+      <ellipse class="petal-1" cx="932" cy="184" rx="4" ry="2" transform="rotate(30 932 184)"/>
+      <ellipse class="petal-2" cx="1090" cy="196" rx="4.2" ry="2.1" transform="rotate(-20 1090 196)"/>
+    </g>
+
+    <g transform="translate(1010, 174)">
+      <path d="M -30,-32 C -32,-62 -18,-76 0,-76 C 18,-76 32,-62 30,-32 C 30,-10 22,6 14,16 L -14,16 C -22,6 -30,-10 -30,-32 Z" fill="#120f1c" stroke="#e9d5ff" stroke-width="1.4"/>
+      <path d="M -27,-34 Q 0,-60 27,-34" fill="none" stroke="#f8fafc" stroke-width="1.2" stroke-dasharray="3 2"/>
+      <path d="M -13,-14 Q -8,-10 -3,-14" fill="none" stroke="#e9d5ff" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M 3,-14 Q 8,-10 13,-14" fill="none" stroke="#e9d5ff" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M -12,16 L -48,46 L -42,74 L 42,74 L 48,46 L 12,16 Z" fill="#120f1c" stroke="#c084fc" stroke-width="1.4"/>
+      <circle cx="0" cy="36" r="5" fill="#f43f5e" stroke="#f8fafc" stroke-width="1"/>
+      <path d="M -26,38 Q 0,58 26,38" fill="none" stroke="#e9d5ff" stroke-width="1" stroke-opacity="0.7"/>
+    </g>
+
+    <text x="1010" y="294" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" font-weight="700" letter-spacing="3.5" fill="#e9d5ff">THE DOLL</text>
+    <text x="1010" y="313" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="9.5" letter-spacing="2" fill="#94a3b8">HUNTER'S DREAM · BLOODBORNE</text>
+  </g>
+</svg>

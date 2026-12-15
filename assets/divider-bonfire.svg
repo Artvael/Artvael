@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 44" width="1200" height="44" role="img" aria-label="Gothic Ember Divider">
+  <defs>
+    <linearGradient id="divLeft" x1="40" y1="22" x2="555" y2="22" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="divRight" x1="645" y1="22" x2="1160" y2="22" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#c084fc" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .pulse { animation: p 3.2s ease-in-out infinite; }
+      @keyframes p { 0%,100% { opacity: 0.65; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+  <rect x="40" y="21.2" width="515" height="1.6" rx="1" fill="url(#divLeft)"/>
+  <rect x="645" y="21.2" width="515" height="1.6" rx="1" fill="url(#divRight)"/>
+  <!-- Left Crystal -->
+  <polygon class="pulse" points="568,22 574,16 580,22 574,28" fill="#7dd3fc"/>
+  <!-- Center Ember -->
+  <path class="pulse" d="M 600,7 C 607,17 610,25 605,33 C 602,36 598,36 595,33 C 590,25 593,17 600,7 Z" fill="#f59e0b"/>
+  <circle cx="600" cy="25" r="3" fill="#fef08a"/>
+  <!-- Right Crescent -->
+  <circle class="pulse" cx="626" cy="22" r="5.5" fill="#e9d5ff"/>
+  <circle cx="629" cy="20" r="4.5" fill="#0d1117"/>
+</svg>

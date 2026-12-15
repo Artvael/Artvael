@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-label="Hunter's Dream and First Flame Footer">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a12"/>
+      <stop offset="50%" stop-color="#130e19"/>
+      <stop offset="100%" stop-color="#08070d"/>
+    </linearGradient>
+    <linearGradient id="fLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#f59e0b" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.55"/>
+    </linearGradient>
+    <style>
+      .up1 { animation: up 4.5s linear infinite; }
+      .up2 { animation: up 5.6s linear infinite 1.5s; }
+      @keyframes up {
+        0%   { transform: translateY(0px); opacity: 0; }
+        20%  { opacity: 0.9; }
+        100% { transform: translateY(-75px); opacity: 0; }
+      }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1200" height="150" rx="14" fill="url(#fBg)"/>
+  <rect x="8" y="8" width="1184" height="134" rx="10" fill="none" stroke="url(#fLine)" stroke-width="1.2"/>
+
+  <!-- Subtle Horizon Hills -->
+  <path d="M 8,125 Q 240,86 480,118 T 940,108 T 1192,122 L 1192,142 L 8,142 Z" fill="#05060b" opacity="0.85"/>
+
+  <!-- Rising Embers & Petals -->
+  <circle class="up1" cx="220" cy="126" r="2" fill="#7dd3fc"/>
+  <circle class="up2" cx="460" cy="130" r="2.2" fill="#fbbf24"/>
+  <circle class="up1" cx="600" cy="128" r="2.4" fill="#f59e0b"/>
+  <circle class="up2" cx="760" cy="128" r="2" fill="#fb923c"/>
+  <circle class="up1" cx="980" cy="126" r="2.2" fill="#e9d5ff"/>
+
+  <text x="600" y="58" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-style="italic" letter-spacing="1.2" fill="#f8fafc">"May the flames guide thee — and may you find your worth in the waking world."</text>
+  <text x="600" y="92" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="11" font-weight="700" letter-spacing="3.5" fill="#fbbf24">ARTVAEL VICTOR  ·  JAKARTA, INDONESIA  ·  SMKN 64 RPL</text>
+</svg>
