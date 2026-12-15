@@ -1,16 +1,13 @@
 <div align="center">
 
-<!-- ANIMATED WAVING HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:1e1b2e,100:0d1117&height=190&section=header&text=Artvael%20Victor&fontSize=58&fontColor=fbbf24&fontAlignY=38&desc=Software%20Engineering%20Student%20%E2%80%A2%20AI%20Enthusiast&descSize=17&descColor=7dd3fc&descAlignY=62&animation=fadeIn" width="100%" alt="Artvael Victor Header" />
-
-<!-- ANIMATED BANNER GIF (Annie Leonhart) -->
-<img src="./assets/annie-attack-on-titan.gif" width="75%" alt="Annie Leonhart — Attack on Titan" />
+<!-- FULL-WIDTH ANIMATED BANNER GIF (Annie Leonhart) -->
+<img src="./assets/annie-attack-on-titan.gif" width="100%" alt="Annie Leonhart — Attack on Titan" />
 
 <br/><br/>
 
 <!-- ANIMATED TYPING SUBTITLE -->
 <a href="https://github.com/Artvael">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=FBBF24&center=true&vCenter=true&multiline=false&width=760&height=42&lines=Software+Engineering+Student+%40+SMKN+64+Jakarta;Full-Stack+Web+Developer+%7C+Laravel+12+%26+Filament;AI+Systems+%26+Prompt+Engineering+Enthusiast;Annie+Leonhart+%C2%B7+The+Fire+Keeper+%C2%B7+The+Doll" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=1000&color=FBBF24&center=true&vCenter=true&multiline=false&width=760&height=44&lines=Hi%2C+I'm+Artvael+Victor+%F0%9F%91%8B;Software+Engineering+Student+%40+SMKN+64+Jakarta;Full-Stack+Web+Developer+%7C+Laravel+12+%26+Filament;AI+Systems+%26+Prompt+Engineering+Enthusiast;Annie+Leonhart+%C2%B7+The+Fire+Keeper+%C2%B7+The+Doll" alt="Typing SVG" />
 </a>
 
 <br/>
