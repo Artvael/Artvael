@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- FULL-WIDTH ANIMATED BANNER GIF (Annie Leonhart) -->
-<img src="./assets/Gemini_Generated_Gif_2147b8f3c07ebfb3.gi" width="100%" alt="Annie Leonhart — Attack on Titan" />
+<img src="./assets/Gemini_Generated_Gif_2147b8f3c07ebfb3.gif" width="100%" alt="Annie Leonhart — Attack on Titan" />
 
 <br/><br/>
 
