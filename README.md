@@ -23,7 +23,7 @@
 
 ---
 
-## 🕯️ About Me
+## About Me
 
 ```yaml
 developer:
@@ -39,7 +39,7 @@ developer:
 
 ---
 
-## ⚔️ Tech Stack & Tools
+## Tech Stack & Tools
 
 <div align="center">
   <a href="https://skillicons.dev">
